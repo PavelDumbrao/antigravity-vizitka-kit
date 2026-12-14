@@ -1,0 +1,39 @@
+{
+  "name": "antigravity-business-card-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Эталонный локальный репозиторий сайта-визитки для Google Antigravity с интервью-гейтом на 20+ вопросов, дизайн-скиллом и Smoke/E2E тестами",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "brief:check": "node .agents/scripts/check-brief.mjs",
+    "setup:tests": "playwright install chromium",
+    "test:smoke": "playwright test --project=smoke",
+    "test:e2e": "playwright test --project=e2e",
+    "verify": "npm run build && npm run test:smoke && npm run test:e2e"
+  },
+  "dependencies": {
+    "@fontsource-variable/golos-text": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/onest": "^5.3.2",
+    "@hyperframes/player": "^0.10.43",
+    "@phosphor-icons/react": "^2.1.10",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
